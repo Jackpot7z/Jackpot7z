@@ -6,6 +6,10 @@
 
 _generated with [abozanona/pacman-contribution-graph](https://abozanona.github.io/pacman-contribution-graph/)_
 
+## About me
+
+I have my own corner of the *Internet* [linux.vodka](linux.vodka)
+
 ## == I'am Using GitHub Under Protest ==
 
 My repositories are currently hosted on GitHub.  This is not ideal; GitHub is a
