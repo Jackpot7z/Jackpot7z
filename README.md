@@ -23,4 +23,4 @@ to develop my Open-Source projects.  I urge you to read about the
 [the Software Freedom Conservancy](https://sfconservancy.org) to understand
 some of the reasons why GitHub is not a good place to host web page repos.
 
- I am on [Codeberg](https://codeberg.org/SIXAXIS) and on [radicle](https://radicle.network/nodes/iris.radicle.network/users/did%3Akey%3Az6MkmijMrAWd1ZXQqHN43XTFRmq2ubEfMpFHpcuDdQzdietX)
+ You can find a mirror of my repositories on [Codeberg](https://codeberg.org/SIXAXIS) and on [radicle](https://radicle.network/nodes/iris.radicle.network/users/did%3Akey%3Az6MkmijMrAWd1ZXQqHN43XTFRmq2ubEfMpFHpcuDdQzdietX) too, cause why not?
