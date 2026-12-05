@@ -1,3 +1,5 @@
+# Welcome to my profile
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jackpot7z/Jackpot7z/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jackpot7z/Jackpot7z/output/pacmanh-contribution-graph.svg">
@@ -8,7 +10,8 @@ _generated with [abozanona/pacman-contribution-graph](https://abozanona.github.i
 
 ## About me
 
-I have my own corner of the *Internet* [linux.vodka](linux.vodka)
+I have my own corner of the *Internet* [linux.vodka](linux.vodka), where you can see pigs fly, just as the *Internet* was always intended to be.
+
 
 ## == I'am Using GitHub Under Protest ==
 
